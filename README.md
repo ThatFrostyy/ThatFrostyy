@@ -10,7 +10,7 @@ I don't move on until it's perfect. I value deep, logically sound architecture o
 #### **[Frontline Frenzy (Steam)](https://store.steampowered.com/app/4234600?snr=5000_5100__)**
 My first Steam release where I built everything from the ground up. When a core flamethrower mechanic didn't match my vision due to the initial architecture, I developed a custom patch fix to ensure the gameplay felt exactly as intended.
 
-#### **Silicon Dreams**
+#### **[Silicon Dreams](https://github.com/ThatFrostyy/SiliconDreams)**
 A deep PC building tycoon and marketplace simulation built with a modern web stack.
 - **Stack:** React, Vite, Zustand, and Firebase.
 - **Logic:** Features a complex component catalog including CPUs, GPUs, and motherboards with real-world socket and interface compatibility.
